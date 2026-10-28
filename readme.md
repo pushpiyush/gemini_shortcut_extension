@@ -1,15 +1,12 @@
 # Gemini Shortcut
 
-A lightweight browser extension for Gemini that helps you start typing faster without needing to move the mouse to the input box.
+A lightweight browser extension for Gemini that helps you start typing faster without needing to move the mouse to focus the input box.
 
 ## Why I built this
 
-When chatting with Gemini, it can be annoying to:
-- scroll with the mouse,
-- then move the cursor back to the text area,
-- and click again just to start typing.
+While browsing a Gemini response, the composer can lose focus. Returning to it usually means moving the pointer and clicking the input field.
 
-This extension solves that by letting you focus the input area with a single keyboard shortcut.
+Gemini Shortcut lets you return to typing with a single keyboard shortcut: press `Shift + F` to focus the input area without reaching for the mouse.
 
 ## Features
 
